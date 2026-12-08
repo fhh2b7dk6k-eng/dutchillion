@@ -1,0 +1,18 @@
+{
+  "vraag": "Noem een Nederlandse rivier",
+  "antwoorden": [
+    { "antwoord": "Rijn",    "niveau": 1, "aliassen": [] },
+    { "antwoord": "Maas",    "niveau": 1, "aliassen": [] },
+    { "antwoord": "IJssel",  "niveau": 2, "aliassen": [] },
+    { "antwoord": "Waal",    "niveau": 2, "aliassen": [] },
+    { "antwoord": "Amstel",  "niveau": 2, "aliassen": [] },
+    { "antwoord": "Schelde", "niveau": 2, "aliassen": ["Westerschelde"] },
+    { "antwoord": "Lek",     "niveau": 3, "aliassen": [] },
+    { "antwoord": "Vecht",   "niveau": 3, "aliassen": ["Utrechtse Vecht", "Overijsselse Vecht"] },
+    { "antwoord": "Dommel",  "niveau": 4, "aliassen": [] },
+    { "antwoord": "Linge",   "niveau": 4, "aliassen": [] },
+    { "antwoord": "Spaarne", "niveau": 4, "aliassen": [] },
+    { "antwoord": "Geul",    "niveau": 5, "aliassen": [] },
+    { "antwoord": "Dinkel",  "niveau": 5, "aliassen": [] }
+  ]
+}
